@@ -8,7 +8,7 @@ export default function Hero() {
       <div className="hero-inner shell">
         <div className="hero-copy">
           <div className="eyebrow"><span className="eyebrow-star">✳</span> L’AVENTURE COMMENCE ICI</div>
-          <h1>Les langues<br/>de <span className="underlined">chez nous</span><br/><span className="highlight-line">ont du peps<span className="punctuation">!</span></span></h1>
+          <h1>Les langues<br/>de <span className="underlined">chez nous</span><br/><span className="highlight-line">ont du peps<span className="punctuation">&#8239;!</span></span></h1>
           <p>Le corse et toute une culture à découvrir. Des mini-jeux, des défis, des petites victoires… et beaucoup de plaisir à apprendre !</p>
           <div className="hero-buttons">
             <a href="#langues" className="btn btn-primary btn-xl">Je me lance ! <ArrowRight size={21}/></a>
